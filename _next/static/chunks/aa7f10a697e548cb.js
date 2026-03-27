@@ -7602,7 +7602,7 @@
                                 "lg:translate-y-[35%] w-full max-lg:flex max-lg:justify-center",
                               children: (0, i.jsx)(rp, {
                                 h1: "Name:",
-                                h2: "PixelCZ",
+                                h2: "CZ Pixelify",
                               }),
                             }),
                           ],
