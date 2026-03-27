@@ -1,0 +1,35 @@
+@font-face {
+  font-family: Londrina Solid;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../media/PixelifySans-Medium.ttf) format("ttf");
+  unicode-range: U+??, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304,
+    U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: Londrina Solid;
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(../media/Silkscreen-Regular.ttf) format("woff2");
+  unicode-range: U+??, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304,
+    U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: Londrina Solid Fallback;
+  src: local(Arial);
+  ascent-override: 110%;
+  descent-override: 27.7%;
+  line-gap-override: 0%;
+  size-adjust: 85.91%;
+}
+.londrina_solid_650572aa-module__s5_IZq__className {
+  font-family: Londrina Solid, Londrina Solid Fallback;
+  font-style: normal;
+}
+.londrina_solid_650572aa-module__s5_IZq__variable {
+  --font-londrina-solid: "Londrina Solid", "Londrina Solid Fallback";
+}
