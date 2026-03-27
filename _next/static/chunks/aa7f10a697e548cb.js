@@ -7226,7 +7226,7 @@
                       (0, i.jsx)(rs.a, {
                         className:
                           "bg-[#E3AF28] w-full max-w-[280px] py-3 text-black rounded-2xl max-lg:mx-auto inline-block text-center font-light text-lg md:text-xl lg:text-2xl xl:text-3xl",
-                        href: "https://pancakeswap.finance/swap?outputCurrency=0xcomingsoon",
+                        href: "https://pancakeswap.finance/swap?outputCurrency=0xd1ea6cd05df518101bd6726c4e285568f5df4444",
                         variants: {
                           hidden: { scale: 0.8, opacity: 0 },
                           visible: {
@@ -7492,10 +7492,10 @@
                                 className:
                                   "text-sm md:text-xl lg:text-2xl lg:tracking-wider font-light",
                                 children:
-                                  "0xcomingsoon",
+                                  "0xd1ea6cd05df518101bd6726c4e285568f5df4444",
                               }),
                               (0, i.jsx)(rh.CopyToClipboard, {
-                                text: "0xcomingsoon",
+                                text: "0xd1ea6cd05df518101bd6726c4e285568f5df4444",
                                 onCopy: () => {
                                   e(!0), setTimeout(() => e(!1), 1500);
                                 },
@@ -7595,7 +7595,7 @@
                             (0, i.jsx)(rp, {
                               h1: "Token Address:",
                               src: "orangeCopy.png",
-                              h2: "0xcomingsoon",
+                              h2: "0xd1ea6cd05df518101bd6726c4e285568f5df4444",
                             }),
                             (0, i.jsx)("div", {
                               className:
@@ -7686,7 +7686,7 @@
                   children: e,
                 }),
                 (0, i.jsx)(rh.CopyToClipboard, {
-                  text: "0xcomingsoon",
+                  text: "0xd1ea6cd05df518101bd6726c4e285568f5df4444",
                   onCopy: () => {
                     o(!0), setTimeout(() => o(!1), 1500);
                   },
